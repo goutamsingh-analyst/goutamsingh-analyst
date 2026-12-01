@@ -1,7 +1,7 @@
 # Goutam Singh Mandloi
 
-**Product & Data Analyst** · **SQL Server · BigQuery · Python · Power BI**  
-4 years in E-commerce & Fintech UX — now focused on funnel drop-offs, cohort retention, pricing/discount margin leakage, and supply chain KPIs.
+**Product & Data Analyst** · **SQL (MSSQL, MySQL) · Python · Power BI**  
+4 years in B2B SaaS & E-commerce UX — now focused on funnel drop-offs, cohort retention, pricing/discount margin leakage, and supply chain KPIs.
 
 📍 Indore, India (Open to Bengaluru, Pune, Gurgaon, Hyderabad & Remote)  
 🔗 [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) · 📧 goutamsingh25652@gmail.com
@@ -10,7 +10,7 @@
 
 ## Why I Bridge UX & Analytics
 
-After 4 years designing fintech and e-commerce product flows, I moved into analytics to answer the questions wireframes can't: *where users actually drop off, which promotions bleed margin, and what the data says to change next.*
+After 4 years designing B2B SaaS dashboards and e-commerce/booking flows (including EV & energy management platforms like Eponet), I moved into analytics to answer the questions wireframes can't: *where users actually drop off, which promotions bleed margin, and what the data says to change next.*
 
 ---
 
@@ -28,14 +28,14 @@ After 4 years designing fintech and e-commerce product flows, I moved into analy
 
 ## Core Toolkit
 
-- **SQL & Warehousing:** Microsoft SQL Server (T-SQL), Google BigQuery, CTEs, Window Functions, Funnel & Cohort Queries, Star Schema Design
+- **SQL & Databases:** Microsoft SQL Server (T-SQL), MySQL, Google BigQuery *(funnel & cohort analysis)*, CTEs, Window Functions, Star Schema Design
 - **BI & Visualization:** Microsoft Power BI (DAX, Power Query ETL, Data Modeling, Executive Dashboards), Matplotlib, Seaborn
 - **Python & Statistics:** pandas, NumPy, SciPy (Hypothesis Testing / Welch's t-test), scikit-learn (Random Forest, KMeans Clustering)
-- **Product & Domain:** E-commerce & Fintech User Journeys, Conversion Funnels, Retention Cohorts, Pricing & Margin Leakage, Supply Chain KPIs
+- **Product & Domain:** B2B SaaS & E-commerce User Journeys, Conversion Funnels, Retention Cohorts, Pricing & Margin Leakage, Supply Chain KPIs
 
 ---
 
 ## Let's Connect
 
-Targeting **Product Analyst** and **Data Analyst** roles in E-commerce, Fintech, and SaaS.  
+Targeting **Product Analyst** and **Data Analyst** roles in E-commerce, SaaS, and Product teams.  
 Reach out on [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) or email **goutamsingh25652@gmail.com**.
