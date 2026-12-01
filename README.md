@@ -4,7 +4,7 @@
 4 years in E-commerce & Fintech UX — now focused on funnel drop-offs, cohort retention, pricing/discount margin leakage, and supply chain KPIs.
 
 📍 Indore, India (Open to Bengaluru, Pune, Gurgaon, Hyderabad & Remote)  
-🔗 [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) · 📧 shivanshsingh7227@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) · 📧 goutamsingh25652@gmail.com
 
 ---
 
@@ -38,4 +38,4 @@ After 4 years designing fintech and e-commerce product flows, I moved into analy
 ## Let's Connect
 
 Targeting **Product Analyst** and **Data Analyst** roles in E-commerce, Fintech, and SaaS.  
-Reach out on [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) or email **shivanshsingh7227@gmail.com**.
+Reach out on [LinkedIn](https://www.linkedin.com/in/goutamsingh-analyst/) or email **goutamsingh25652@gmail.com**.
